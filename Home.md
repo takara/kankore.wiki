@@ -5,4 +5,8 @@
 
 
 
-<!-- https://github.com/takraalim/test/wiki/%E8%89%A6%E3%81%93%E3%82%8C -->
+
+<!-- 
+https://github.com/takraalim/test/wiki/%E8%89%A6%E3%81%93%E3%82%8C 
+https://zenn.dev/noraworld/articles/lgtm-github-actions
+-->
